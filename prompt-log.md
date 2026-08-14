@@ -41,3 +41,11 @@ Stage 4
 
     Replace the placeholders with live market data and create a table with the named ranges, value, source retrieval timestamp, and notes/proxy used.
     ✗ Parity gap of $-29,984 — in a real model this means a formula error (wrong rate basis, inverted ratio, or mis-sized loan), not an arbitrage.
+
+Stage 5
+
+    Provided Claude my spec and market data
+    Asked Claude to compute all hedge outcomes and recommend a strategy
+    Asked Claude to compare its computation with my workbook
+    Help me with validation doc and a recommendation memo following the template from Stage 1
+    Added raw LLM as an appendix to recommendation memo
